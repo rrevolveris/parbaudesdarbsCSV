@@ -1,4 +1,6 @@
-﻿string path = Path.Combine(AppContext.BaseDirectory, "employees.csv");
+﻿using System.IO;
+
+string path = Path.Combine(AppContext.BaseDirectory, "employees.csv");
 
 string[] lines = File.ReadAllLines(path);
 
